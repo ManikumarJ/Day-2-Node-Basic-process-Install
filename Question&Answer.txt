@@ -1,0 +1,13 @@
+What is HTTP module?
+
+An HTTP module is a built-in module in Node.js that allows us to create a web server and handle HTTP requests and responses.
+
+It is used to Create a server, Send responses to the browser, Handle client requests (GET, POST, etc.)
+
+---------------------------------------------------------------------------------------
+
+what is the machine and run time environment it is? in Node
+
+In Node.js, the machine refers to the physical computer system (hardware and operating system) where the Node.js application is executed.
+
+the runtime environment is Node.js itself, which provides the necessary platform and features to execute JavaScript code outside the browser using the V8 engine.
